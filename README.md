@@ -56,6 +56,12 @@ Progress is logged to stdout. Already-processed files are tracked in `processed_
 4. If upload fails, posts a text-only fallback reply with the original Slack URL
 5. Records each processed file so re-runs are safe
 
+## Disclaimer
+
+This is an unofficial tool, not affiliated with or endorsed by Slack or Pumble. The file upload feature uses undocumented Pumble internal APIs (reverse-engineered from the Pumble SDK source) and a session token extracted from browser DevTools. This may not comply with Pumble's Terms of Service. Use at your own risk and verify compliance with both platforms' terms before running.
+
+Without the session token, the script uses only the official Pumble addon API and falls back to text-only replies (no file re-uploads).
+
 ## License
 
 MIT
