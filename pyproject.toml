@@ -1,0 +1,7 @@
+[project]
+name = "slack-to-pumble"
+version = "0.1.0"
+description = "Migrate media files from Slack to Pumble after a workspace import"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
